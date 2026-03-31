@@ -34,3 +34,30 @@
 [submodule "Travel-Configuration"]
 	path = Travel-Configuration
 	url = https://github.com/nadun-sankalpa/Travel-Configuration.git
+[submodule "Railway-Project-Configurations"]
+	path = Railway-Project-Configurations
+	url = https://github.com/charitha200304/Railway-Project-Configurations.git
+[submodule "Railway-Project-Platform-Api-Gateway"]
+	path = Railway-Project-Platform-Api-Gateway
+	url = https://github.com/charitha200304/Railway-Project-Platform-Api-Gateway.git
+[submodule "Railway-Project-Platform-Service-Registry"]
+	path = Railway-Project-Platform-Service-Registry
+	url = https://github.com/charitha200304/Railway-Project-Platform-Service-Registry.git
+[submodule "Railway-Project-Service-Enrollment"]
+	path = Railway-Project-Service-Enrollment
+	url = https://github.com/charitha200304/Railway-Project-Service-Enrollment.git
+[submodule "Railway-Project-Service-Program"]
+	path = Railway-Project-Service-Program
+	url = https://github.com/charitha200304/Railway-Project-Service-Program.git
+[submodule "Railway-Project-Services"]
+	path = Railway-Project-Services
+	url = https://github.com/charitha200304/Railway-Project-Services.git
+[submodule "Railway-Project-Service-Student"]
+	path = Railway-Project-Service-Student
+	url = https://github.com/charitha200304/Railway-Project-Service-Student.git
+[submodule "Railway-Project-Webapp"]
+	path = Railway-Project-Webapp
+	url = https://github.com/charitha200304/Railway-Project-Webapp.git
+[submodule "Railway-Project-Platform-Config-Server"]
+	path = Railway-Project-Platform-Config-Server
+	url = https://github.com/charitha200304/Railway-Project-Platform-Config-Server.git
